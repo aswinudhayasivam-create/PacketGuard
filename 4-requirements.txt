@@ -1,0 +1,7 @@
+flask>=3.0
+onnxruntime>=1.17
+tokenizers>=0.15
+PyMuPDF>=1.24
+huggingface_hub>=0.20
+pytest>=8.0
+playwright>=1.40
