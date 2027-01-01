@@ -2,12 +2,10 @@
 
 ## Purpose
 
-Built 2026-11-30 for the Agents that Act hackathon (StudentChakra) as a
-working local prototype of the "checked question-paper packet" idea:
-checked paper clips -> model unit suggestions -> human review -> gated,
-versioned export with undo. The build was approved by the user; naming a
-pilot, publishing a repository, and submitting anything were not approved
-and have not happened.
+Built 2026-11-30 as a working local prototype of the "checked question-paper
+packet" idea: checked paper clips -> model unit suggestions -> human review ->
+gated, versioned export with undo. It runs on one machine, keeps every document
+local, and publishes nothing.
 
 ## Decisions
 
